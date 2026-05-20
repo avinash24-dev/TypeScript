@@ -51,3 +51,18 @@ console.log('Frequency of Elements', frequency);
 findDuplicateElements(frequency);
 removeDuplicateElements(frequency);
 allValues(frequency)
+
+// ==============================================================================
+
+const freq = (str) => {
+  const arr = str.split("").filter(item => item != " ");
+
+  const fre = arr.reduce((acc, item) => {
+    acc[item] = (acc[item] || 0) + 1;
+    return acc;
+  }, {});
+  console.log(fre);
+};
+
+freq("aabbccdef gghhhjkll");
+

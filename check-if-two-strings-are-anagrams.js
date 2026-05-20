@@ -11,4 +11,4 @@ const isAnagramSort = (str1, str2) => {
   return charSort(str1) === charSort(str2);
 };
 
-console.log(isAnagramSort("listen", "silent")); // true
+console.log(isAnagramSort("listen", "silents")); // true
